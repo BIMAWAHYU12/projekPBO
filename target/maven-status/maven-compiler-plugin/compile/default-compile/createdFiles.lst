@@ -1,0 +1,15 @@
+controller\DashboardServlet.class
+controller\TransaksiServlet.class
+com\werehouse\werehouseelektronik\JakartaRestConfiguration.class
+dao\TransaksiDAO.class
+controller\AuthServlet.class
+model\StokTransaksi.class
+dao\BarangDAO.class
+model\Barang.class
+model\Kategori.class
+util\DatabaseUtil.class
+controller\BarangServlet.class
+dao\UserDAO.class
+dao\KategoriDAO.class
+com\werehouse\werehouseelektronik\resources\JakartaEE10Resource.class
+model\User.class
